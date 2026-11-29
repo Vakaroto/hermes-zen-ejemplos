@@ -1,0 +1,6 @@
+# Para un perfil de PRUEBA. No probado con ZEN. Cambia IP_DEL_EQUIPO.
+model:
+  provider: custom
+  default: gemma4:12b
+  base_url: http://IP_DEL_EQUIPO:11434/v1
+  context_length: 64000
